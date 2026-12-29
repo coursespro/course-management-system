@@ -1,0 +1,20 @@
+# 1. Navigate to your folder
+cd /path/to/your-folder
+
+# 2. Initialize a new Git repository
+git init
+
+# 3. Stage all files and subfolders
+git add .
+
+# 4. Commit the files
+git commit -m "Initial commit"
+
+# 5. Rename the default branch to main
+git branch -M main
+
+# 6. Link your local folder to the organization repository
+git remote add origin https://github.com
+
+# 7. Push the files to GitHub
+git push -u origin main
